@@ -42,8 +42,15 @@ def paavalikko(pelaaja):
         if valinta == "1":
             aloita_peli(pelaaja)
         elif valinta == "2":
-            ohjeet(pelaaja)
-
+            print("")
+            ohjeet()
+        elif valinta == "3":
+            print("")
+            print("tulossa")
+        elif valinta == "4":
+            break
+        else:
+            print("Valitse 1-4")
 
 nimi = input("Nimi: ")
 ika = kysy_ika()
@@ -52,4 +59,3 @@ pelaaja = Pelaaja(nimi, ika)
 pelaaja.tallenna()
 print("Tervetuloa!", pelaaja.nimi)
 paavalikko(pelaaja)
-
